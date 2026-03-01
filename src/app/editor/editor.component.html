@@ -1,0 +1,15 @@
+<p>editor works!</p>
+<label>Tipos de Tratamentos:</label>
+<select id="tratamentos" multiple style="width: 300px">
+  <option
+    *ngFor="let t of tiposTratamentos"
+    [value]="t.id">
+    {{ t.nome }}
+  </option>
+</select>
+
+
+<ckeditor [editor]="Editor" [(ngModel)]="editorData"></ckeditor>
+
+<h3>Conteúdo atual:</h3>
+<div [innerHTML]="editorData"></div>
