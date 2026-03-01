@@ -40,4 +40,8 @@ export class EditorComponent implements AfterViewInit {
          ($('#tratamentos').val() as string[] || []).map(Number);
       });
   }
+
+  salvar(){
+    console.log('Conteúdo do editor:', this.editorData);
+  }
 }
